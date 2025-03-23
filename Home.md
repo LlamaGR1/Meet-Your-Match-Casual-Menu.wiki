@@ -4,7 +4,7 @@ Welcome to the Meet-Your-Match-Casual-Menu wiki!
 To access the mm settings when "main_menu_no_party.res" is enabled, click the "play" label above "find a game"<br>
 _____**************(image here)**************_____
 
-# Extras / Utilities Drawer
+# UTILITIES DRAWER
 
 - **Vote Map 1 - 2 - 3;** vote map from left to right
 - **DemoUI;** toggles the demo playback
