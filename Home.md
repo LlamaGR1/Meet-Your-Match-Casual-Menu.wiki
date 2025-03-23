@@ -1,7 +1,7 @@
 Welcome to the Meet-Your-Match-Casual-Menu wiki!
 
 # Matchmaking Settings
-To access the mm settings when "main_menu_no_party.res" is enabled, click the icon next to the "play" label above "find a game"
+To access the mm settings when "main_menu_no_party.res" is enabled, click the "play" label above "find a game"
 (image here)
 
 # Extras / Utilities Drawer
