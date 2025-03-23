@@ -10,6 +10,7 @@ _____**************(image here)**************_____
 - **DemoUI;** toggles the demo playback
 - **Console;** toggles the developer console
 - **HUD Reload;** fixes hud glitches
+- ***;** advanced fix hud glitches
 - **Sound Reload;** fixes audio glitches
 - **Fix Invis Players;** fixes invisible players
 - **Clear Decals;** clears sprays, bullet holes & blood
