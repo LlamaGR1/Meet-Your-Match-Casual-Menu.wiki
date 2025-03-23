@@ -1,5 +1,8 @@
 Welcome to the Meet-Your-Match-Casual-Menu wiki!
 
+# Matchmaking Settings
+To access the mm settings, click the icon next to the "play" label above "find a game"
+
 # Extras / Utilities Drawer
 
 - **Vote Map 1 - 2 - 3;** vote map from left to right
