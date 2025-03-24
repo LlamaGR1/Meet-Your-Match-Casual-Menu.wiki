@@ -14,3 +14,14 @@ _____**************(image here)**************_____
 - **Sound Reload;** fixes audio glitches
 - **Fix Invis Players;** fixes invisible players
 - **Clear Decals;** clears sprays, bullet holes & blood
+
+# customisation
+- 1
+- 2
+- 3
+- 4
+
+# extras within customisation
+- 1
+- 2
+- 3
