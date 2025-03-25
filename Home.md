@@ -14,6 +14,9 @@ _____**************(image here)**************_____
 - **Sound Reload;** fixes audio glitches
 - **Fix Invis Players;** fixes invisible players
 - **Clear Decals;** clears sprays, bullet holes & blood
+- **HUD MinMode;** toggles min mode on and off
+- **ItemTest Map;** connects you to itemtest map locally
+- ***;** opens the itemtest menu
 
 # customisation
 - 1
@@ -25,3 +28,4 @@ _____**************(image here)**************_____
 - 1
 - 2
 - 3
+- 4
