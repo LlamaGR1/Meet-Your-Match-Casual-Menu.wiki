@@ -15,6 +15,11 @@ To access the Matchmaking Settings when "main_menu_no_party" is enabled, click t
 - **FIX INVIS PLAYERS;** fixes invisible players
 - **CONSOLE;** toggles the developer console
 
+---
+
+> [!NOTE]
+> Move a .res file into the "enabled" folder, and remove the previous file with the same name
+
 # CUSTOMISATION
 - **main_menu_party;** Meet Your Match Main Menu with "Friends" & "Messages" buttons
 - **main_menu_no_party;** Meet Your Match Main Menu without "Friends" & "Messages" buttons, to access the "Matchmaking Settings", click the hidden button next to the "Play" text
