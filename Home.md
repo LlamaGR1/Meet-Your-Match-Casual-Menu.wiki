@@ -1,7 +1,50 @@
 Welcome to the Meet-Your-Match-Casual-Menu wiki!
 
+# VANILLA KILLFEED
+To revert to the vanilla killfeed, navigate to '/Meet Your Match Casual Menu/scripts/', & delete 'mod_textures.txt', then open 'hudlayout.res' and replace 'HudDeathNotice' with this:
+
+<details>
+<summary>Expand</summary>
+
+```
+	HudDeathNotice
+	{
+		"fieldName"		"HudDeathNotice"
+		"visible"		"1"
+		"enabled"		"1"
+		"xpos"			"r640"
+		"ypos"			"18"
+		"wide"			"628"
+		"tall"			"468"
+
+		"MaxDeathNotices"	"4"
+		"IconScale"		"0.35"
+		"LineHeight"	"16"
+		"LineSpacing"	"4"
+		"CornerRadius"	"3"
+		"RightJustify"	"1"
+
+		"TextFont"		"Default"
+
+		"TeamBlue"		"HUDBlueTeamSolid"
+		"TeamRed"		"HUDRedTeamSolid"
+		"IconColor"		"HudWhite"
+		"LocalPlayerColor"	"HUDBlack"
+
+		"BaseBackgroundColor"	"46 43 42 220"
+		"LocalBackgroundColor"	"245 229 196 200"
+	}
+```
+
+</details>
+
+Now reload the HUD within the Utilities Drawer
+
+# VANILLA SCOREBOARD
+Navigate to '/Meet Your Match Casual Menu/resource/ui/', & delete 'scoreboard.res'
+
 # MATCHMAKING SETTINGS
-To access the Matchmaking Settings when "main_menu_no_party" is enabled, click the "PLAY" text above the "FIND A GAME" button
+To access the Matchmaking Settings when 'main_menu_no_party' is enabled, click the 'PLAY' text above the 'FIND A GAME' button
 
 # UTILITIES DRAWER
 - **Vote Map 1 - 2 - 3;** vote map from left to right
@@ -15,26 +58,13 @@ To access the Matchmaking Settings when "main_menu_no_party" is enabled, click t
 - **FIX INVIS PLAYERS;** fixes invisible players
 - **CONSOLE;** toggles the Developer Console
 
----
-
-> [!NOTE]
-> Move a .res file into the "enabled" folder, only include 1 .res file with the same function
-
 # CUSTOMISATION
-- **main_menu_party;** Meet Your Match Main Menu with 'Friends' & 'Messages' buttons
-- **main_menu_no_party;** Meet Your Match Main Menu without 'Friends' & 'Messages' buttons
+> [!NOTE]
+> Move a .res file into the 'enabled' folder, only include 1 .res file with the same function
+- **main_menu_party;** MyM main menu with 'Friends' & 'Messages' buttons
+- **main_menu_no_party;** MyM main menu without 'Friends' & 'Messages' buttons
 - **main_menu_style_mym;** MyM backgrounds & logo
-- **main_menu_style_vanilla;** Vanilla backgrounds & logo
-- **class_loadout_master;** adds Passive Attributes & ability to switch to team RED & BLU
-- **class_loadout_vanilla;** vanilla Loadout
-- **scoreboard_old;** pre-Tough Break Scoreboard
-- **scoreboard_vanilla;** vanilla Scoreboard with some bugfixes
+- **main_menu_style_vanilla;** vanilla backgrounds & logo
 - **advanced_options_tf2c;** Team Fortress 2 Classic Advanced Options style
 - **advanced_options_vanilla;** vanilla Advanced Options with some bugfixes
-
-# EXTRAS CUSTOMISATION
-- **shop_image_new;** "NEW" image next to the "SHOP" button
-- **character_info_and_setup;** "CHARACTER INFO AND SETUP" text in Loadout
-- **mann_co_catalog;** "MANN CO. CATALOG" text in Shop
-- **replays_and_movies;** "REPLAYS AND MOVIES" text in Replays
-- **currently_equipped;** "CURRENTLY EQUIPPED:" text in Class Loadout
+- **shop_image_new;** 'NEW' image next to the 'SHOP' button
