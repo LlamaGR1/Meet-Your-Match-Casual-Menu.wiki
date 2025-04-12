@@ -10,8 +10,6 @@ To revert to the vanilla killfeed, navigate to '/Meet Your Match Casual Menu/scr
 	HudDeathNotice
 	{
 		"fieldName"		"HudDeathNotice"
-		"visible"		"1"
-		"enabled"		"1"
 		"xpos"			"r640"
 		"ypos"			"18"
 		"wide"			"628"
