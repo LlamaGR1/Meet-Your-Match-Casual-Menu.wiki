@@ -1,45 +1,7 @@
 Welcome to the Meet-Your-Match-Casual-Menu wiki!
 
-# VANILLA KILLFEED
-To revert to the vanilla killfeed, navigate to '/Meet Your Match Casual Menu/scripts/', & delete 'mod_textures.txt', then open 'hudlayout.res' and replace 'HudDeathNotice' with this:
-
-<details>
-<summary>Expand</summary>
-
-```
-	HudDeathNotice
-	{
-		"fieldName"		"HudDeathNotice"
-		"xpos"			"r640"
-		"ypos"			"18"
-		"wide"			"628"
-		"tall"			"468"
-
-		"MaxDeathNotices"	"4"
-		"IconScale"		"0.35"
-		"LineHeight"	"16"
-		"LineSpacing"	"4"
-		"CornerRadius"	"3"
-		"RightJustify"	"1"
-
-		"TextFont"		"Default"
-
-		"TeamBlue"		"HUDBlueTeamSolid"
-		"TeamRed"		"HUDRedTeamSolid"
-		"IconColor"		"HudWhite"
-		"LocalPlayerColor"	"HUDBlack"
-
-		"BaseBackgroundColor"	"46 43 42 220"
-		"LocalBackgroundColor"	"245 229 196 200"
-	}
-```
-
-</details>
-
-Now reload the HUD within the Utilities Drawer
-
-# VANILLA SCOREBOARD
-Navigate to '/Meet Your Match Casual Menu/resource/ui/', & delete 'scoreboard.res'
+# VANILLA SCOREBOARD & LOADING SCREEN
+Navigate to '.../resource/ui/', then delete 'scoreboard.res' & 'statsummary.res'
 
 # MATCHMAKING SETTINGS
 To access the Matchmaking Settings when 'main_menu_no_party' is enabled, click the 'PLAY' text above the 'FIND A GAME' button
@@ -63,6 +25,8 @@ To access the Matchmaking Settings when 'main_menu_no_party' is enabled, click t
 - **main_menu_no_party;** MyM main menu without 'Friends' & 'Messages' buttons
 - **main_menu_style_mym;** MyM backgrounds & logo
 - **main_menu_style_vanilla;** vanilla backgrounds & logo
+- **class_loadout_master;** adds Passive Attributes & ability to switch to team RED & BLU
+- **class_loadout_vanilla;** vanilla class loadout
 - **advanced_options_tf2c;** Team Fortress 2 Classic Advanced Options style
 - **advanced_options_vanilla;** vanilla Advanced Options with some bugfixes
 - **shop_image_new;** 'NEW' image next to the 'SHOP' button
