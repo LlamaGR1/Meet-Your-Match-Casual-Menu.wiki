@@ -27,6 +27,4 @@ To access the Matchmaking Settings when 'main_menu_no_party' is enabled, click t
 - **main_menu_style_vanilla;** vanilla backgrounds & logo
 - **class_loadout_master;** adds Passive Attributes & ability to switch to team RED & BLU
 - **class_loadout_vanilla;** vanilla class loadout
-- **advanced_options_tf2c;** Team Fortress 2 Classic Advanced Options style
-- **advanced_options_vanilla;** vanilla Advanced Options with some bugfixes
 - **shop_image_new;** 'NEW' image next to the 'SHOP' button
