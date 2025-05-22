@@ -12,7 +12,7 @@ To access the Matchmaking Settings when 'main_menu_no_party' is enabled, click t
 - **CLEAR DECALS;** clears blood, bullet holes & sprays
 - **RELOAD SOUNDS;** fixes audio glitches
 - **RELOAD HUD;** fixes HUD glitches
-- **🔧(wrench icon);** advanced fixes HUD glitches (not recommended)
+- **ADV. RELOAD HUD 🔧 (wrench icon);** advanced fixes HUD glitches (not recommended)
 - **FIX INVIS PLAYERS;** fixes invisible players
 - **CONSOLE;** toggles the Developer Console
 
