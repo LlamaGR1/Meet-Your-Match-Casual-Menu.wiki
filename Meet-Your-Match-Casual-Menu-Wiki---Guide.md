@@ -1,5 +1,3 @@
-Welcome to the Meet-Your-Match-Casual-Menu wiki!
-
 # VANILLA SCOREBOARD & LOADING SCREEN
 Navigate to '.../resource/ui/', then delete 'scoreboard.res' & 'statsummary.res'
 
